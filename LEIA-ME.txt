@@ -1,0 +1,49 @@
+MEU FINANCEIRO - PORTELA | APK READY
+
+Identificador fixo do aplicativo:
+br.com.portela.meufinanceiro
+
+Nome:
+Meu Financeiro
+
+COMO GERAR O APK NO WINDOWS
+
+Pré-requisitos:
+1. Node.js LTS
+2. Android Studio
+
+Forma mais simples:
+1. Extraia esta pasta.
+2. Dê dois cliques em PREPARAR-ANDROID.bat.
+3. O script instala as dependências, cria/sincroniza o projeto Android
+   e tenta abrir o Android Studio.
+4. No Android Studio, aguarde o projeto carregar.
+5. Vá em:
+   Build > Build App Bundle(s) / APK(s) > Build APK(s)
+6. Após concluir, o Android Studio mostrará um link para localizar o APK.
+
+Via terminal:
+npm install
+npx cap add android
+npx cap sync android
+npx cap open android
+
+Para futuras versões:
+- substitua os arquivos dentro de www/
+- execute:
+  npx cap sync android
+- gere o APK novamente no Android Studio
+
+IMPORTANTE SOBRE OS DADOS
+O aplicativo usa armazenamento local do WebView.
+Atualizar o APK mantendo o mesmo appId e assinatura normalmente preserva
+os dados do aplicativo. Mesmo assim, use Backup > Exportar backup antes
+de atualizações importantes.
+
+Ao migrar do navegador para o APK:
+1. Exporte o backup JSON na versão do navegador.
+2. Instale o APK.
+3. Abra Meu Financeiro.
+4. Vá em Backup > Importar backup.
+
+Desenvolvido por Portela.

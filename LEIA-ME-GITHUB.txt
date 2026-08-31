@@ -1,0 +1,76 @@
+MEU FINANCEIRO - PORTELA | GITHUB ACTIONS
+
+Este projeto gera o APK automaticamente pelo GitHub.
+Você NÃO precisa instalar Android Studio para fazer a compilação.
+
+PRIMEIRA VEZ
+
+1. Crie um repositório NOVO no GitHub.
+   Sugestão de nome:
+   meu-financeiro-portela
+
+2. Extraia este ZIP no computador.
+
+3. No GitHub, dentro do repositório:
+   Add file > Upload files
+
+4. Envie TODO o conteúdo extraído, inclusive:
+   - pasta .github
+   - pasta www
+   - package.json
+   - capacitor.config.json
+   - .gitignore
+
+IMPORTANTE:
+A pasta .github pode ficar oculta no Windows dependendo das configurações.
+Ela precisa estar no repositório, pois contém:
+.github/workflows/build-apk.yml
+
+5. Faça o commit dos arquivos.
+
+6. Abra a aba:
+   Actions
+
+7. Procure:
+   Gerar APK - Meu Financeiro
+
+O workflow também é executado automaticamente quando houver push na branch main.
+
+8. Aguarde a compilação terminar.
+
+9. Abra a execução concluída.
+
+10. Em Artifacts, baixe:
+    Meu-Financeiro-APK
+
+11. Extraia o ZIP baixado pelo GitHub.
+    Dentro estará:
+    Meu-Financeiro.apk
+
+12. Envie/baixe esse APK no celular e instale.
+
+DADOS
+-----
+Antes de sair da versão do navegador:
+Backup > Exportar backup
+
+Depois de instalar o APK:
+Backup > Importar backup
+
+IDENTIFICADOR FIXO
+------------------
+br.com.portela.meufinanceiro
+
+OBSERVAÇÃO SOBRE ESTA PRIMEIRA COMPILAÇÃO
+-----------------------------------------
+O workflow gera um APK DEBUG, adequado para instalar e testar diretamente
+no seu próprio Android. Para distribuição formal ou Play Store, posteriormente
+devemos configurar um APK/AAB de release assinado.
+
+ATUALIZAÇÕES FUTURAS
+--------------------
+Quando houver uma nova versão do sistema, os arquivos dentro de www/
+podem ser atualizados no repositório. Um novo push na branch main dispara
+outra compilação automaticamente.
+
+Desenvolvido por Portela.
